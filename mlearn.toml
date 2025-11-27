@@ -1,0 +1,22 @@
+[project]
+name = "mlearn_lib"
+version = "0.1.0-dev"
+description = "A demonstration version of my side project Python library."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+authors = [
+    { name = "Sergei Smolnikov" }
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+]
+
+dependencies = []  
+
+[tool.demo]
+status = "demo"
+notes = "This is not a stable release."
